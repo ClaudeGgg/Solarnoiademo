@@ -125,7 +125,7 @@ sup{font-size:.6em;font-family:var(--sans)}
 /* Collapse */
 .col{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s var(--ease)}
 .col>div{overflow:hidden}
-.open>.col,.col.open{grid-template-rows:1fr}
+.open>.col,.col.open,.steps li.open .col{grid-template-rows:1fr}
 
 /* Difference */
 .reasons{margin:2.5rem auto 0;max-width:64rem;display:grid;gap:1rem}
